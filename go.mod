@@ -10,6 +10,7 @@ require (
 )
 
 require (
+	github.com/PycMono/go-error-sdk v1.1.1
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect

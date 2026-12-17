@@ -2,7 +2,6 @@ package httpserver
 
 import (
 	"context"
-	"errors"
 	"fmt"
 	"io"
 	"net"
@@ -11,6 +10,7 @@ import (
 
 	"github.com/PycMono/go-context-sdk/bizctx"
 	"github.com/PycMono/go-context-sdk/tracing"
+	errorsdk "github.com/PycMono/go-error-sdk"
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
@@ -146,5 +146,5 @@ func externalIP() (string, error) {
 			return ip.String(), nil
 		}
 	}
-	return "", errors.New("are you connected to the network?")
+	return "", errorsdk.NewSysError(errorsdk.CodeUnknown, "未找到可用的网络接口，请检查网络连接")
 }

@@ -1,3 +1,5 @@
+github.com/PycMono/go-error-sdk v1.1.1 h1:bLUMJYPR1Kd0I3nn/sD2ACRSryHY9ybc6JCN9Cx/XqI=
+github.com/PycMono/go-error-sdk v1.1.1/go.mod h1:eU8xsvXonOY6+rJlhR1qsF5r6VLIQkOwlWk7ID8M9EI=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
 github.com/cespare/xxhash/v2 v2.3.0/go.mod h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
