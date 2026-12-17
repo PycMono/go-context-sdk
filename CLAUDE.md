@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # go-context-sdk Development Guide
 
 ## Architecture
